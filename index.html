@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div p{
+            background-color: rgb(134, 134, 233);
+            color: rgb(222, 11, 7);
+        }
+        section>p{
+            color: blue;
+        }
+        h2+p{
+            color: rgb(228, 219, 40);
+        }
+        section~p{
+            color: rgb(100, 4, 255);
+        }
+        input[type]{
+            background-color: rgb(233, 206, 171);
+            border: 2px solid lavender;
+            color: black;
+        }
+        a {
+            color: violet;   
+        }
+        button{
+            background-color: rgb(0, 229, 153);
+            color: aliceblue;
+        }
+        button:hover{
+            background-color: blueviolet;
+            color: black;
+        }
+        button:active{
+            background-color: blue;
+            color: black;
+        }
+        input:focus{
+            border: 2px solid red;
+            outline: 0px;
+        }
+        li:first-child{
+            color: darkmagenta;
+        }
+        li:nth-child(2n){
+            color:red;
+        }
+        p:nth-child(2){
+            color: rgb(96, 7, 179);
+        }
+        p:nth-of-type(2){
+            color: red;
+        }
+        input[type]:checked{
+            color: blueviolet;
+        }
+        input:disabled{
+            color: brown;
+        }
+        div:empty{
+            background-color: yellow;
+            height: 30px;
+        }
+        p:not(.special){
+            color:green;
+        }
+        div :is(h1,h2,p){
+            color: blue;
+        }
+
+
+    </style>
+</head>
+<body>
+    <h3>Decenter_selector</h3>
+    <div>
+        <p>Parent</p>
+        <p>Child 1</p>
+        <section>
+            <p>Grand Child</p>
+        </section>
+    </div>
+    <hr>
+
+    <h3>Child selector</h3>
+    <section>Parent
+        <p>Child</p>
+        <p>Child2</p>
+    </section><hr>
+
+    <h3>Adjacent sibling</h3>
+    <h2>Heading</h2>
+    <p>Apple</p>
+    <p>Banana</p><hr>
+
+    <h3>General sibling</h3>
+    <section>
+        <p>sibling1</p>
+        <p>sibling2</p>
+    </section>
+
+    <h3>Attribute Selector</h3>
+    <label for="">Name:</label>
+    <input type="text" required><br><br>
+    <label for="">Email:</label>
+    <input type="password"><br><br>
+    <label for="">Phone_No</label>
+    <input type="email"><br><br><hr>
+
+    <h3>Attribute Value Selector</h3>
+    <a href="https://www.samsung.com/in/smartphones/galaxy-a57/buy/?&cid=in_pd_pmax_google_galaxy-a57_ongoing_a57-26-pmax-lti-pfm_pla_product-kv_1ur-590022l-2026&utm_source=google&utm_medium=paid&utm_campaign=-23694610765--&utm_term=&gad_source=1&gad_campaignid=23694617890&gbraid=0AAAAADm5iQW7T2mvrqXiBsNZ5KeW_etHF&gclid=Cj0KCQiA_bnYBhDcARIsANd3ZIqILwll-Ap3j-lpeQOP4J_kziGbQQyPHVApMguLqB9BNbWuLag-BgAaAjgaEALw_wcB">Samsung</a>
+    <a href="https://www.apple.com/in/store?afid=p240%7Cgo~cmp-11116556120~adg-109516736379~ad-824318968708_kwd-10778630~dev-c~ext-~prd-~mca-~nt-search&cid=aos-in-kwgo-txt-brand-brand--">Apple</a>
+    <hr>
+    <h2>Psudo Class</h2>
+    <h3>Hover , Active </h3>
+    <button>Click Here to see changes</button><hr>
+    <h3>Focus</h3>
+    <label for="">Name:</label>
+    <input type="text"><hr>
+    <h3>First child & Nth Child</h3>
+    <ul class="fc">
+        <li>item1</li>
+        <li>item2</li>
+        <li>item3</li>
+    </ul>
+    <ul>
+        <li>item 1</li>
+        <li>item 2</li>
+        <li>item 3</li>
+        <li>item 4</li>
+        <li>item 5</li>
+        <li>item 6</li>
+    </ul>
+    <hr>
+    <div>
+        <h2>Heading 1</h2>
+        <p>Paragraph 1</p>
+        <h2>Heading 2</h2>
+        <p>Paragraph 2</p>
+        <p>Paragraph 3</p>
+    </div>
+    <hr>
+    <h3>Checked</h3>
+    <input type="checkbox" id="ac">
+    <label for="ac">Accept Terms </label>
+    <hr>
+    <h3>Enable , Disable , Required</h3>
+    <input type="text" required><br>
+    <input type="text" disabled><br>
+    <input type="text" enable><br>
+    <hr>
+    <h3>Empty</h3>
+    <div></div>
+    <div>Hello</div>
+
+    <hr>
+    <h3>not()</h3>
+    <p class="first">Paragraph 1</p>
+    <p class="special">Paragraph 2</p>
+    <p class="third">Paragraph 3</p><hr>
+    <h3>is()</h3>
+    <div>
+        <h1>Hello</h1>
+        <h2>Bro</h2>
+        <p>How are you</p>
+
+    </div>
+</body>
+</html>
